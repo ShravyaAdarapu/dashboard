@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dash-bg: #020408;
+  --color-dash-card: #1a1c20;
+  --color-dash-border: rgba(255, 255, 255, 0.08);
+  --color-dash-muted: #6870a6;
+  --color-dash-primary: #cac5fe;
+  --color-dash-success: #49de50;
+  --color-dash-danger: #f75353;
+  --color-dash-accent-blue: #60a5fa;
+  --color-dash-accent-pink: #f472b6;
+}
